@@ -36,4 +36,3 @@ Navbar.prototype = {
     aboutName: PropTypes.string
 }
 
-
